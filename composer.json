@@ -1,0 +1,16 @@
+{
+    "name": "dinesh/core-blog",
+    "description": "This is the core php learning repository",
+    "autoload": {
+        "psr-4": {
+            "Dinesh\\CoreBlog\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "dinesh",
+            "email": "Dinesh@Vcarenoida.com"
+        }
+    ],
+    "require": {}
+}
